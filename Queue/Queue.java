@@ -1,4 +1,4 @@
-package Queue;
+package queue;
 
 class Node {
     int data;

@@ -1,4 +1,4 @@
-package LinkedList;
+package linkedList;
 
 class DoubleNode {
     DoubleNode prev;

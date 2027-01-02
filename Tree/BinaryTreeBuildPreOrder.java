@@ -1,4 +1,4 @@
-package Tree;
+package tree;
 
 class QueueNode {
     Node data;
